@@ -3,9 +3,10 @@ import react from '@vitejs/plugin-react';
 import { fileURLToPath } from 'node:url';
 
 const src = fileURLToPath(new URL('./src', import.meta.url));
+const isVercel = Boolean(process.env.VERCEL);
 
 export default defineConfig({
-  base: '/Eduverse-React-Platform/',
+  base: isVercel ? '/' : '/Eduverse-React-Platform/',
   plugins: [react()],
   resolve: {
     alias: {
