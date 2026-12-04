@@ -1,0 +1,56 @@
+[
+  {
+    "id": "GenAI",
+    "cat": "ai",
+    "title": "Generative AI & LLM Systems Architecture",
+    "desc": "Learn fine-tuning, RAG pipelines, transformer engineering, and deployment with Sophia Chen (Ex-OpenAI).",
+    "rating": 4.9,
+    "reviews": 4210,
+    "price": 89
+  },
+  {
+    "id": "UIUX",
+    "cat": "design",
+    "title": "Interactive UI/UX & Micro-Interactions",
+    "desc": "Design expressive digital products in Figma, master advanced prototyping, and deliver tokens with Marcus Thorne.",
+    "rating": 4.8,
+    "reviews": 2890,
+    "price": 0
+  },
+  {
+    "id": "AlgoTrading",
+    "cat": "business",
+    "title": "Python for Algorithmic Trading & Quant",
+    "desc": "Build backtesting engines, statistical arbitrage strategies, and order routing systems with Quant Analyst Priya Sharma.",
+    "rating": 4.9,
+    "reviews": 1740,
+    "price": 79
+  },
+  {
+    "id": "CloudNative",
+    "cat": "ai",
+    "title": "Full-Stack Cloud Native (Go & Kubernetes)",
+    "desc": "Distributed microservices architecture, gRPC pipelines, and cloud infra scaling with Staff Eng Alex Rivera.",
+    "rating": 4.9,
+    "reviews": 3120,
+    "price": 99
+  },
+  {
+    "id": "PM",
+    "cat": "business",
+    "title": "Product Management & Strategic Growth",
+    "desc": "Customer discovery, unit economics, PRD writing, and executive leadership by VP of Product David Kim.",
+    "rating": 4.7,
+    "reviews": 1850,
+    "price": 69
+  },
+  {
+    "id": "MCAT",
+    "cat": "certs",
+    "title": "Medical MCAT & Science Mastery",
+    "desc": "High-yield biological systems, organic chemistry shortcuts, and diagnostic test simulation with Dr. Sarah Lin.",
+    "rating": 4.9,
+    "reviews": 2100,
+    "price": 120
+  }
+]

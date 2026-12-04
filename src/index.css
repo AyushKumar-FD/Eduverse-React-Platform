@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* From the Stitch export <style> block */
+@layer base {
+  html, body { margin: 0; padding: 0; }
+  body { overscroll-behavior: none; }
+  html { scroll-behavior: smooth; }
+  main > :first-child { margin-top: 0 !important; }
+  main > :last-child { margin-bottom: 0 !important; }
+  /* anchors land below the fixed 80px header */
+  [id] { scroll-margin-top: 96px; }
+
+  /* DESIGN.md → Focus Rings: 3px indigo ring (35%) offset by 2px white */
+  button:focus-visible, a:focus-visible, [role='slider']:focus-visible, select:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #fff, 0 0 0 5px rgba(79, 70, 229, 0.35);
+  }
+}
+::-webkit-scrollbar { display: none; }
+
+/* DESIGN.md → Primary button: 2px downward press */
+button:active:not(:disabled) { transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* Theme switch: View Transitions circular reveal (see ThemeContext) */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-old(root) { z-index: 1; }
+::view-transition-new(root) { z-index: 2; }
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* Animate UI icons (see components/animate-ui) — sized like the Material spans they replace */
+@layer components {
+  .aicon { font-size: 24px; width: 1em; height: 1em; flex-shrink: 0; display: inline-block; vertical-align: middle; overflow: visible; }
+  .aicon-host { display: inline-flex; align-items: center; justify-content: center; line-height: 1; }
+}
